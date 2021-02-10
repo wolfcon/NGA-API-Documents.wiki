@@ -1,6 +1,6 @@
 Welcome to the NGA-API-Documents!
 
-[Home](Home)
+[App API](https://github.com/wolfcon/NGA-API-Documents/)
 
 [1. 数据格式](数据格式)
 
